@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: market-data-distributor
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: market-data-distributor
+  template:
+    metadata:
+      labels:
+        app: market-data-distributor
+    spec:
+      containers:
+      - name: server
+        image: udaypandey113/market-data:latest
+        ports:
+        - containerPort: 8080

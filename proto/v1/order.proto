@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package v1;
+option go_package = "./proto/v1;v1";
+
+service OrderService {
+    rpc SubmitOrder(OrderRequest) returns (OrderResponse);
+}
+
+message OrderRequest {
+    string user_id = 1;
+    string symbol = 2;
+    double quantity = 3;
+    double price = 4;
+    enum Side {
+        BUY = 0;
+        SELL = 1;
+    }
+    Side side = 5;
+}
+
+message OrderResponse {
+    string order_id = 1;
+    string status = 2;
+}

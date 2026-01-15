@@ -1,0 +1,28 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+
+# Build directories
+bin/
+obj/
+build/
+target/          # Rust build output
+node_modules/
+vendor/**/testdata
+
+# Git
+.git
+.gitignore
+
+# IDE/editor stuff
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

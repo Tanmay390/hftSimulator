@@ -1,0 +1,7 @@
+{
+    "user_id": "user-123",
+    "symbol": "AAPL",
+    "quantity": 10.0,
+    "price": 150.50,
+    "side": "BUY"
+}

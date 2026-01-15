@@ -1,0 +1,17 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: clearing-settlement
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: clearing-settlement
+  template:
+    metadata:
+      labels:
+        app: clearing-settlement
+    spec:
+      containers:
+      - name: server
+        image: udaypandey113/clearing-settlement:latest

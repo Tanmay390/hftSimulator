@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: order-gateway
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: order-gateway
+  template:
+    metadata:
+      labels:
+        app: order-gateway
+    spec:
+      containers:
+      - name: server
+        image: udaypandey113/order-gateway:latest
+        ports:
+        - containerPort: 50051

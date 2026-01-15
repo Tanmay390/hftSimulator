@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package v1;
+option go_package = "./proto/v1;v1";
+
+message Trade {
+    uint64 trade_id = 1;
+    uint64 buy_order_id = 2;
+    uint64 sell_order_id = 3;
+    double price = 4;
+    double quantity = 5;
+}

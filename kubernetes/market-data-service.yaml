@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: market-data-service
+spec:
+  type: LoadBalancer
+  ports:
+  - port: 8080
+    targetPort: 8080
+  selector:
+    app: market-data-distributor
